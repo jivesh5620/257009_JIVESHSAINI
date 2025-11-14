@@ -1,0 +1,196 @@
+-> DBMS(Data Base Management System)
+
+Definition ->   Database Management System (DBMS) is a software program that acts as an interface between a user and a database, allowing for the creation, storage, organization, management, and retrieval of data. It provides a controlled and secure environment for managing data, ensuring data integrity, consistency, and security, and supporting multiple users simultaneously.
+
+Functions of DBMS
+
+Data storage, retrieval, and update
+User administration & security
+Backup and recovery
+Concurrency control
+Data integrity management
+
+--> .......Using Software in DBMS.......
+MYSQL Workbench
+
+--> Types of DBMS
+RDBMS
+OODBMS
+
+
+--> The data in the form of JSON is also known as a RDBMS(Relational Data Base Management System)
+
+--> Types of RDBMS
+
+       1.MYSQL
+       2.PostgreSQL
+       3.Mango DB
+       4.Oracle
+
+--> The data in the form of TABULAR form is also known as a Tabulation Data
+
+SQL(Structured Query Language)
+
+DEFINITION - SQL is a programming language used to store, manage, and retrieve data from databases. It helps you create tables, insert data, update records, delete records, and search information inside a database.
+
+1.What does CREATE TABLE ?
+
+Definition :
+⦁CREATE TABLE is a command in SQL used to make a new table in your database.
+⦁Think of it like creating a new empty Excel sheet with column names.
+
+Example -
+    CREATE TABLE Students (
+id int,name varchar(50),age int);
+
+->This creates a table named Students with 3 columns:
+
+⦁	id (number)
+⦁	name (text)
+⦁	age (number)
+
+
+2. What does VARCHAR mean?
+
+Definition -> 
+VARCHAR means variable character → it is used when you want to store text/words.
+⦁ Variable means it can store text of different lengths, up to a limit.
+
+Example - name VARCHAR(50)
+
+This means:
+
+->The name column can store text up to 50 characters
+(like "Jivesh Saini" , "Dipankar Saha" , "Mohit Yadav" , "Vansh Takayia" etc.)
+
+
+CREATE TABLE STUDENTS_MARKS(
+   Name varchar(100),Rollno. int, mathsmarks int, sciencemarks int,chemistrymarks int ,   physicsmarks int
+  )
+  
+  INSERT INTO STUDENTS_MARKS(Name ,Rollno, mathsmarks , sciencemarks ,chemistrymarks , physicsmarks ) values
+
+  ('Mohit',257118,89,65,89,15),
+  ('Jivesh',257009,79,16,46,46),
+  ('Dipankar',257245,47,46,46,78),
+  ('Vansh',257178,46,46,45,46);
+  
+    SELECT*FROM STUDENTS_MARKS;
+
+
+REPLACE THE NAME AND DEPT THIS CODE
+
+-- create
+CREATE TABLE EMPLOYEE (
+  empId INTEGER PRIMARY KEY,
+  name TEXT NOT NULL,
+  dept TEXT NOT NULL
+);
+
+-- insert
+INSERT INTO EMPLOYEE VALUES (0001, 'Clark', 'Sales');
+INSERT INTO EMPLOYEE VALUES (0002, 'Dave', 'Accounting');
+INSERT INTO EMPLOYEE VALUES (0003, 'Ava', 'Sales');
+
+-- fetch 
+
+update EMPLOYEE set name = 'Jivesh Saini' where empId =0001;
+update EMPLOYEE set name = 'Vansh Takayia' where empId =0002;
+update EMPLOYEE set name = 'Dipankar Saha' where empId =0003;
+
+
+update EMPLOYEE set dept = 'AI ENGINNER' where empId =0001;
+update EMPLOYEE set dept = 'ML ENGINNER' where empId =0002;
+update EMPLOYEE set dept = 'AI ENGINNER' where empId =0003;
+
+
+
+SELECT * FROM EMPLOYEE 
+
+DDL (DATA DEFINTION LANGUAGE)
+
+ Definition of DDL
+
+DDL (Data Definition Language) is a category of SQL commands used to define, create, modify, and delete the structure of database objects such as tables, schemas, indexes, and views.
+
+DDL commands tell the database what structure should exist.
+
+ Common Uses of DDL
+
+DDL is mainly used for:
+
+1. Creating database objects
+
+Create tables, schemas, views, indexes, etc.
+Example: CREATE TABLE Students (...);
+
+2. Modifying the structure of existing objects
+
+Add or remove columns
+
+Change data types
+
+Modify constraints
+Example: ALTER TABLE Students ADD age INT;
+
+3. Deleting database objects
+
+Remove tables, views, indexes
+Example: DROP TABLE Students;
+
+4. Renaming database objects
+
+Rename table or column
+Example: RENAME TABLE Students TO Learners;
+
+5. Truncating data quickly
+
+Delete all rows from a table without removing its structure
+Example: TRUNCATE TABLE Students;
+
+ Main DDL Commands
+Command	Use
+CREATE -->Create new database objects
+ALTER  -->Modify existing objects
+DROP   -->Delete objects permanently
+TRUNCATE-->Remove all data from a table
+RENAME -->Change name of an object
+
+DML (Data Manipulation Language)
+
+ Definition of DML
+
+DML (Data Manipulation Language) is a category of SQL commands used to manage and manipulate the data stored inside database tables.
+
+DML works on the data, not on the structure.
+
+ Uses of DMl
+
+DML is mainly used for:
+
+1. Inserting new records
+
+Add new rows into a table.
+Example: INSERT INTO Students VALUES (...);
+
+2. Updating existing records
+
+Modify data in one or more rows.
+Example: UPDATE Students SET age = 20 WHERE id = 1;
+
+3. Deleting records
+
+Remove selected rows from a table.
+Example: DELETE FROM Students WHERE id = 1;
+
+4. Retrieving data
+
+Fetch required records from a table.
+Example: SELECT * FROM Students;
+
+ Main DML Commands
+Command	Use
+SELECT	--> Retrieve data
+INSERT	--> Add new data
+UPDATE	--> Modify existing data
+DELETE	--> Remove selected data
